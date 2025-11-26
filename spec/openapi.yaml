@@ -1,0 +1,17 @@
+openapi: 3.0.0
+info:
+  title: Park Streaming Hub API
+  version: 0.1.0
+paths:
+  /api/parks:
+    get:
+      summary: List parks
+      responses:
+        '200':
+          description: OK
+  /api/streams:
+    post:
+      summary: Register stream
+      responses:
+        '201':
+          description: Created
